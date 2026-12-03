@@ -1,0 +1,22 @@
+"AddonInfo"
+{
+	"addonTitle"						"Pasiri | Remastered"
+	"addonAuthor"						"gori-pop (Original), gibby (Remaster)"
+	"addonURL0"							""
+	"addonDescription"					"Cola!"
+	"addonSteamAppID"					"550"
+	"addonVersion"						"1.0"
+
+	"addonContent_Campaign"				"1"
+	"addonContent_Versus"				"1"
+	"addonContent_Map"					"0"
+	"addonContent_Survivor"				"0"
+	"addonContent_Skin"					"0"
+	"addonContent_BossInfected"			"0"
+	"addonContent_CommonInfected"		"0"
+	"addonContent_Music"				"0"
+	"addonContent_Sound"				"0"
+	"addonContent_Prop"					"0"
+	"addonContent_Script"				"1"
+	"addonContent_Weapon"				"0"
+}

@@ -1,0 +1,19 @@
+
+//Give me the Cola
+"yukkuri.cola1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_100dB"
+	"pitch"			"PITCH_NORM"
+	"wave"			"pasiri/m1_cola1.wav"
+}
+//Thanks!
+"yukkuri.cola2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_100dB"
+	"pitch"			"PITCH_NORM"
+	"wave"			"pasiri/m1_cola2.wav"
+}

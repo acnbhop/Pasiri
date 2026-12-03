@@ -1,0 +1,28 @@
+
+//Present for you
+"yukkuri.present"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_100dB"
+	"pitch"			"PITCH_NORM"
+	"wave"			"pasiri/m2_present.wav"
+}
+//Give me the cola
+"yukkuri.m2cola1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_100dB"
+	"pitch"			"PITCH_NORM"
+	"wave"			"pasiri/m2_cola1.wav"
+}
+//Go to rocket
+"yukkuri.m2cola2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_100dB"
+	"pitch"			"PITCH_NORM"
+	"wave"			"pasiri/m2_cola2.wav"
+}
