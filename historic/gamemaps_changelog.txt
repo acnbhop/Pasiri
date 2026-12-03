@@ -1,0 +1,49 @@
+07/17/10
+=========
+
+update
+
+Added addon sound.cache
+
+map1
+Added survivor talk
+Added infected ladder
+
+map2
+Added survivor talk
+Fixed infected ladder
+
+map3
+Added survivor talk
+
+map4
+Added survivor talk
+
+
+07/04/10
+=========
+
+map 1
+added items
+
+map 2
+added items
+Fixed NAV
+Fixed Infected can block the ladder
+Reduced Witch (However, depending on AI director.)
+
+map 3
+added items
+Fixed Infected enter the elevator
+Fixed shortcut !
+
+map 4
+added items
+Fixed EscapeVehicle door
+changed finale vscript
+
+
+06/27/10
+=========
+
+No revision notes have been added by the developer.
